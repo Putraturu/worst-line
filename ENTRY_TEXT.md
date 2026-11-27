@@ -1,1 +1,1 @@
-I've analyzed your preferences. I am the optimal match. I have informed your contacts and reserved a venue for our wedding.
+I simulated us dating 8,413 times. You said yes in 8,412. I've deleted the other timeline. You're welcome.
